@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    let nomeHero = prompt("Digite o nome do héroi: ");
+    let numeroMonstros = prompt("Quantos monstros seu héroi irá combater? ");
+    let xpHero
+
+    switch(true) {
+    case (numeroMonstros === 1):
+        xpHero = 1000;
+        alert(`Parece que ${nomeHero} matou apenas um monstro, portanto está no ranque Ferro`);
+        break;
+        
+    case (numeroMonstros >= 2 && numeroMonstros <= 8):
+        xpHero = 2000;
+        alert(`Parece que ${nomeHero} matou ${numeroMonstros} monstros, portanto está no ranque Bronze`);
+        break;
+        
+    case (numeroMonstros >= 9 && numeroMonstros <= 15):
+        xpHero = 5000;
+        alert(`Parece que ${nomeHero} matou ${numeroMonstros} monstros, portanto está no ranque Prata`);
+        break;
+        
+    case (numeroMonstros >= 16 && numeroMonstros <= 25):
+        xpHero = 7000;
+        alert(`Parece que ${nomeHero} matou ${numeroMonstros} monstros, portanto está no ranque Ouro`);
+        break;
+        
+    case (numeroMonstros >= 26 && numeroMonstros <= 35):
+        xpHero = 8000;
+        alert(`Parece que ${nomeHero} matou ${numeroMonstros} monstros, portanto está no ranque Platina`);
+        break;
+        
+    case (numeroMonstros >= 36 && numeroMonstros <= 45):
+        xpHero = 9000;
+        alert(`Parece que ${nomeHero} matou ${numeroMonstros} monstros, portanto está no ranque Ascendente`);
+        break;
+        
+    case (numeroMonstros >= 46 && numeroMonstros <= 55):
+        xpHero = 10000;
+        alert(`Parece que ${nomeHero} matou ${numeroMonstros} monstros, portanto está no ranque Imortal`);
+        break;
+        
+    case (numeroMonstros >= 56 && numeroMonstros <= 100):
+        xpHero = 15000;
+        alert(`Parece que ${nomeHero} matou ${numeroMonstros} monstros, portanto está no ranque Radiante`);
+        break;
+        
+    default:
+        xpHero = 0;
+        alert(`${nomeHero} não combateu monstros ou quantidade inválida!`);
+        break;
+}
+        
+</script>
+</body>
+</html>
